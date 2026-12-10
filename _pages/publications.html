@@ -2,35 +2,40 @@
 layout: archive
 title: "Publications"
 permalink: /publications/
-author_profile: true
+author_profile: false
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<p>Publications by Raúl Cabido Valladolid · <a href="https://orcid.org/0000-0002-9178-9224">ORCID</a></p>
 
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
+<nav aria-label="Publication categories">
+  <ul>
+    {% for section in site.data.publications %}
+      <li><a href="#{{ section[0] | slugify }}">{{ section[0] | escape }}</a></li>
     {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+  </ul>
+</nav>
 
-
-
+{% for section in site.data.publications %}
+  {% assign section_id = section[0] | slugify %}
+  <section aria-labelledby="{{ section_id }}">
+    <h2 id="{{ section_id }}">{{ section[0] | escape }}</h2>
+    <ul class="publications">
+      {% for publication in section[1] %}
+        <li id="{{ publication.id | escape }}">
+          <strong>
+            {% if publication.enlace %}
+              <a href="{{ publication.enlace | escape }}">{{ publication.titulo | escape }}</a>
+            {% else %}
+              {{ publication.titulo | escape }}
+            {% endif %}
+          </strong><br>
+          {{ publication.autores | join: ", " | escape }}<br>
+          <cite>{{ publication.medio | escape }}</cite>{% if publication.volumen %},
+            {{ publication.volumen | escape }}{% endif %}{% if publication.numero %} ({{ publication.numero | escape }}){% endif %}{% if publication.paginas %},
+            pp. {{ publication.paginas | escape }}{% endif %}{% if publication.numero_articulo %},
+            article {{ publication.numero_articulo | escape }}{% endif %} ({{ publication.ano }}).
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+{% endfor %}
