@@ -1,0 +1,30 @@
+---
+layout: archive
+title: "Research Projects"
+permalink: /research-projects/
+author_profile: false
+---
+
+<p>Funded research projects involving Raúl Cabido Valladolid.</p>
+
+{% for project in site.data.research_projects %}
+  <section id="{{ project.id | escape }}">
+    <h2>{{ project.title | escape }}</h2>
+    <p>
+      <strong>Role:</strong> {{ project.role | escape }}<br>
+      <strong>Funder:</strong> {{ project.funder | escape }}
+      {% if project.start or project.end %}
+        <br><strong>Project period:</strong>
+        {% if project.start %}
+          <time datetime="{{ project.start }}">{{ project.start | date_to_string }}</time>
+          {% if project.end %}–{% endif %}
+        {% else %}
+          Until
+        {% endif %}
+        {% if project.end %}
+          <time datetime="{{ project.end }}">{{ project.end | date_to_string }}</time>
+        {% endif %}
+      {% endif %}
+    </p>
+  </section>
+{% endfor %}
