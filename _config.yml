@@ -26,10 +26,11 @@ author:
   avatar           : "perfil-interior-desenfocado.png"
   name             : "Raul Cabido Valladolid"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
+  bio              : "Computer Vision & Applied AI"
   location         : "Map"
   location_url     : "https://maps.app.goo.gl/pr3VNPK4pPwaofyf6"
   employer         : "Rey Juan Carlos University"
+  employer_url     : "https://www.urjc.es/"
   uri              : # URL
   email            : "raul.cabido@urjc.es"
 
