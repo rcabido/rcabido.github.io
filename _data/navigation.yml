@@ -11,6 +11,12 @@ main:
   - title: "Publications"
     url: /publications/
 
+  - title: "Research Projects"
+    url: /research-projects/
+
+  - title: "Knowledge Transfer"
+    url: /knowledge-transfer/
+
   - title: "Talks"
     url: /talks/    
 
