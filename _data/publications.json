@@ -352,6 +352,47 @@
       "enlace": "https://doi.org/10.1109/PDP.2014.64"
     },
     {
+      "id": "publicaciones-026",
+      "titulo": "UNA PLATAFORMA DE EVALUACIÓN DOCENTE BASADA EN EL ANÁLISIS DE OPINIONES",
+      "autores": [
+        "S. MONTALVO",
+        "E. G. PARDO",
+        "R. CABIDO",
+        "M. GALLEGO"
+      ],
+      "ano": 2013,
+      "medio": "II CONGRESO INTERNACIONAL SOBRE APRENDIZAJE, INNOVACIÓN Y COMPETITIVIDAD (CINAIC 2013)",
+      "paginas": "198–203"
+    },
+    {
+      "id": "publicaciones-024",
+      "titulo": "ALSYSTEM: Autonomous Learning System in Computer Science Degrees",
+      "autores": [
+        "F. GORTÁZAR",
+        "R. CABIDO",
+        "E. G. PARDO",
+        "A. DUARTE",
+        "J. F. VÉLEZ"
+      ],
+      "ano": 2012,
+      "medio": "ICERI2012 Proceedings",
+      "paginas": "1172–1176"
+    },
+    {
+      "id": "publicaciones-025",
+      "titulo": "SISTEMA DESTINADO AL APRENDIZAJE AUTÓNOMO Y A LA EVALUACIÓN DE COMPETENCIAS EN LOS GRADOS DE INFORMÁTICA",
+      "autores": [
+        "F. G. BELLAS",
+        "R. CABIDO",
+        "E. G. PARDO",
+        "A. DUARTE",
+        "J. VÉLEZ"
+      ],
+      "ano": 2012,
+      "medio": "III JORNADAS EN INNOVACIÓN Y TIC EDUCATIVAS (JITICE 2012)",
+      "paginas": "101–104"
+    },
+    {
       "id": "publicaciones-041",
       "titulo": "URJCyUNED at ImageCLEF 2012 Photo Annotation Task",
       "autores": [
