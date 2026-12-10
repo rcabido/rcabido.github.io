@@ -1,0 +1,53 @@
+---
+layout: archive
+title: "Knowledge Transfer"
+permalink: /knowledge-transfer/
+author_profile: false
+---
+
+<nav aria-label="Knowledge transfer categories">
+  <ul>
+    {% for section in site.data.knowledge_transfer %}
+      <li><a href="#{{ section[0] | slugify }}">{{ section[0] | escape }}</a></li>
+    {% endfor %}
+  </ul>
+</nav>
+
+{% for section in site.data.knowledge_transfer %}
+  {% assign section_id = section[0] | slugify %}
+  <section aria-labelledby="{{ section_id }}">
+    <h2 id="{{ section_id }}">{{ section[0] | escape }}</h2>
+    {% for entry in section[1] %}
+      <article id="{{ entry.id | escape }}">
+        <h3>{{ entry.title | escape }}</h3>
+        <p>
+          {% if entry.inventors %}
+            <strong>Inventors:</strong> {{ entry.inventors | join: ", " | escape }}<br>
+            <strong>Application granted:</strong>
+          {% else %}
+            {{ entry.kind | escape }}{% if entry.date %} · {% endif %}
+          {% endif %}
+          {% if entry.date %}
+            <time datetime="{{ entry.date | escape }}">{% case entry.date.size %}{% when 4 %}{{ entry.date }}{% when 7 %}{{ entry.date | append: "-01" | date: "%B %Y" }}{% else %}{{ entry.date | date_to_string }}{% endcase %}</time>
+            {% if entry.end %} – <time datetime="{{ entry.end | escape }}">{{ entry.end | date_to_string }}</time>{% endif %}
+          {% endif %}
+          {% if entry.applications %}
+            · <strong>Worldwide Applications:</strong>
+            {% for application in entry.applications %}
+              <a href="{{ application.url | escape }}">{{ application.number | escape }}</a>{% unless forloop.last %}, {% endunless %}
+            {% endfor %}
+          {% endif %}
+          {% if entry.role %}
+            <br><strong>Role:</strong> {{ entry.role | escape }}
+          {% endif %}
+          {% if entry.partner %}
+            <br><strong>Partner:</strong> {{ entry.partner | escape }}
+          {% endif %}
+          {% if entry.url %}
+            <br><a href="{{ entry.url | escape }}">{{ entry.link_label | escape }}</a>
+          {% endif %}
+        </p>
+      </article>
+    {% endfor %}
+  </section>
+{% endfor %}

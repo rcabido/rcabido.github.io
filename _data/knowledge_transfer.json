@@ -1,0 +1,142 @@
+{
+  "Patents": [
+    {
+      "id": "transferencia-028",
+      "title": "Systems and methods for fine adjustment of roof models",
+      "kind": "Patent family",
+      "date": "2021-12-23",
+      "inventors": [
+        "Raúl Cabido Valladolid",
+        "Juan Carlos Núñez Moreno",
+        "Javier Sánchez Egido"
+      ],
+      "applications": [
+        {
+          "number": "US11651552B2",
+          "url": "https://patents.google.com/patent/US11651552B2/en"
+        },
+        {
+          "number": "US12307593B2",
+          "url": "https://patents.google.com/patent/US12307593B2/en"
+        }
+      ]
+    },
+    {
+      "id": "transferencia-001",
+      "title": "Computer vision systems and methods for modeling three-dimensional structures using two-dimensional segments detected in digital aerial images",
+      "kind": "Patent family",
+      "date": "2020-01-02",
+      "inventors": [
+        "José Luis Esteban",
+        "Raúl Cabido Valladolid",
+        "Francisco Rivas"
+      ],
+      "applications": [
+        {
+          "number": "EP3814986B1",
+          "url": "https://patents.google.com/patent/EP3814986B1/en"
+        },
+        {
+          "number": "US11494978B2",
+          "url": "https://patents.google.com/patent/US11494978B2/en"
+        },
+        {
+          "number": "US12165259B2",
+          "url": "https://patents.google.com/patent/US12165259B2/en"
+        }
+      ]
+    }
+  ],
+  "Projects": [
+    {
+      "id": "transferencia-033",
+      "title": "Investigación multidisciplinar sobre la efectividad del sistema de alertas de alergia a medicamentos en el ámbito de un hospital universitario",
+      "kind": "Research contract",
+      "role": "Co-Principal Investigator",
+      "date": "2025-06-17",
+      "end": "2025-10-16",
+      "partner": "Fundación de la Sociedad Española de Alergología e Inmunología Clínica para el Fomento de la Investigación"
+    },
+    {
+      "id": "transferencia-038",
+      "title": "Investigación multidisciplinar sobre la efectividad del sistema de alertas de alergia a medicamentos en el ámbito de un hospital universitario",
+      "kind": "Research contract",
+      "role": "Co-Principal Investigator",
+      "date": "2024-09-25",
+      "end": "2025-09-24",
+      "partner": "Fundación de la Sociedad Española de Alergología e Inmunología Clínica para el Fomento de la Investigación"
+    },
+    {
+      "id": "transferencia-036",
+      "title": "Investigación de técnicas para el reconocimiento automático del ruido mecánico percibido por los pasajeros de un automóvil",
+      "kind": "Research contract",
+      "role": "Research team member",
+      "date": "2021-07-29",
+      "end": "2022-06-01",
+      "partner": "BE CAE & TEST S.R.L."
+    },
+    {
+      "id": "transferencia-030",
+      "title": "Integración de métodos de inteligencia artificial y realidad mixta para la mejora de la percepción y navegación de personas con baja visión en entornos urbanos",
+      "kind": "Research contract",
+      "role": "Research team member",
+      "date": "2021-02-04",
+      "end": "2021-09-03",
+      "partner": "Biel Glasses"
+    },
+    {
+      "id": "transferencia-034",
+      "title": "Desarrollo de sistemas de visión artificial inteligentes aplicados a la transformación tecnológica del sector de valorización de residuos para la implantación de una economía circular efectiva en la industria",
+      "kind": "Research contract",
+      "role": "Co-Principal Investigator",
+      "date": "2021-01-29",
+      "end": "2024-01-28",
+      "partner": "Pixelabs"
+    },
+    {
+      "id": "transferencia-029",
+      "title": "Consultoría Traducción LSE",
+      "kind": "Research contract",
+      "role": "Co-Principal Investigator",
+      "date": "2020-05-22",
+      "end": "2020-05-31",
+      "partner": "Etéreo Experience, S.L."
+    },
+    {
+      "id": "transferencia-035",
+      "title": "Proyecto para contar individuos en grandes espacios abiertos",
+      "kind": "Research contract",
+      "role": "Co-Principal Investigator",
+      "date": "2019-12-20",
+      "end": "2020-09-19",
+      "partner": "Acciona, S.A."
+    },
+    {
+      "id": "transferencia-004",
+      "title": "SIP2.0: CÁLCULO ACELERADO DE MAPAS DE PROFUNDIDAD PARA PRODUCCIÓN 3D",
+      "kind": "Research contract",
+      "role": "Collaborating researcher",
+      "date": "2012-01-20",
+      "end": "2012-06-16",
+      "partner": "Mediapro"
+    },
+    {
+      "id": "transferencia-003",
+      "title": "PARALELIZACIÓN DE ALGORITMOS DE PROCESADO DE IMÁGENES",
+      "kind": "Research contract",
+      "role": "Collaborating researcher",
+      "date": "2010-09-01",
+      "end": "2010-11-30",
+      "partner": "Mediapro"
+    },
+    {
+      "id": "transferencia-002",
+      "title": "EMPLEO DE PROCESAMIENTO GPU APLICADO A COMPUTACIÓN MASIVA DE DATOS",
+      "kind": "Research contract",
+      "role": "Collaborating researcher",
+      "date": "2010-01-01",
+      "end": "2010-04-30",
+      "partner": "Endesa Energía"
+    }
+  ]
+}
