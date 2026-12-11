@@ -4,7 +4,6 @@
       "id": "transferencia-028",
       "title": "Systems and methods for fine adjustment of roof models",
       "kind": "Patent family",
-      "date": "2021-12-23",
       "inventors": [
         "Raúl Cabido Valladolid",
         "Juan Carlos Núñez Moreno",
@@ -13,19 +12,21 @@
       "applications": [
         {
           "number": "US11651552B2",
-          "url": "https://patents.google.com/patent/US11651552B2/en"
+          "url": "https://patents.google.com/patent/US11651552B2/en",
+          "grant_date": "2023-05-16"
         },
         {
           "number": "US12307593B2",
-          "url": "https://patents.google.com/patent/US12307593B2/en"
+          "url": "https://patents.google.com/patent/US12307593B2/en",
+          "grant_date": "2025-05-20"
         }
-      ]
+      ],
+      "first_publication": "2021-12-23"
     },
     {
       "id": "transferencia-001",
       "title": "Computer vision systems and methods for modeling three-dimensional structures using two-dimensional segments detected in digital aerial images",
       "kind": "Patent family",
-      "date": "2020-01-02",
       "inventors": [
         "José Luis Esteban",
         "Raúl Cabido Valladolid",
@@ -34,17 +35,21 @@
       "applications": [
         {
           "number": "EP3814986B1",
-          "url": "https://patents.google.com/patent/EP3814986B1/en"
+          "url": "https://patents.google.com/patent/EP3814986B1/en",
+          "grant_date": "2026-02-11"
         },
         {
           "number": "US11494978B2",
-          "url": "https://patents.google.com/patent/US11494978B2/en"
+          "url": "https://patents.google.com/patent/US11494978B2/en",
+          "grant_date": "2022-11-08"
         },
         {
           "number": "US12165259B2",
-          "url": "https://patents.google.com/patent/US12165259B2/en"
+          "url": "https://patents.google.com/patent/US12165259B2/en",
+          "grant_date": "2024-12-10"
         }
-      ]
+      ],
+      "first_publication": "2020-01-02"
     }
   ],
   "Projects": [

@@ -22,19 +22,19 @@ author_profile: true
         <h3>{{ entry.title | escape }}</h3>
         <p>
           {% if entry.inventors %}
-            <strong>Inventors:</strong> {{ entry.inventors | join: ", " | escape }}<br>
-            <strong>Application granted:</strong>
+            <strong>Inventors:</strong> {{ entry.inventors | join: ", " | escape }}
           {% else %}
             {{ entry.kind | escape }}{% if entry.date %} · {% endif %}
-          {% endif %}
-          {% if entry.date %}
-            <time datetime="{{ entry.date | escape }}">{% case entry.date.size %}{% when 4 %}{{ entry.date }}{% when 7 %}{{ entry.date | append: "-01" | date: "%B %Y" }}{% else %}{{ entry.date | date_to_string }}{% endcase %}</time>
-            {% if entry.end %} – <time datetime="{{ entry.end | escape }}">{{ entry.end | date_to_string }}</time>{% endif %}
+            {% if entry.date %}
+              <time datetime="{{ entry.date | escape }}">{% case entry.date.size %}{% when 4 %}{{ entry.date }}{% when 7 %}{{ entry.date | append: "-01" | date: "%B %Y" }}{% else %}{{ entry.date | date_to_string }}{% endcase %}</time>
+              {% if entry.end %} – <time datetime="{{ entry.end | escape }}">{{ entry.end | date_to_string }}</time>{% endif %}
+            {% endif %}
           {% endif %}
           {% if entry.applications %}
-            · <strong>Worldwide Applications:</strong>
+            <br><strong>Worldwide Applications:</strong>
             {% for application in entry.applications %}
-              <a href="{{ application.url | escape }}">{{ application.number | escape }}</a>{% unless forloop.last %}, {% endunless %}
+              <a href="{{ application.url | escape }}">{{ application.number | escape }}</a>
+              (granted <time datetime="{{ application.grant_date | escape }}">{{ application.grant_date | date_to_string }}</time>){% unless forloop.last %}, {% endunless %}
             {% endfor %}
           {% endif %}
           {% if entry.role %}
