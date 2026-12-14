@@ -69,12 +69,12 @@
     },
     {
       "id": "publicaciones-014",
-      "titulo": "PERFORMANCE EVALUATION OF A 3D MULTI-VIEW BASED PARTICLE FILTER FOR VISUAL OBJECT TRACKING USING GPUS AND MULTICORE CPUS",
+      "titulo": "Performance evaluation of a 3D multi-view based particle filter for visual object tracking using GPUs and multicore CPUs",
       "autores": [
-        "D. CONCHA",
-        "R. CABIDO",
-        "J.J. PANTRIGO",
-        "A.S. MONTEMAYOR"
+        "D. Concha",
+        "R. Cabido",
+        "J.J. Pantrigo",
+        "A.S. Montemayor"
       ],
       "ano": 2018,
       "medio": "Journal of Real-Time Image Processing",
@@ -87,10 +87,10 @@
       "id": "publicaciones-013",
       "titulo": "Real-time human body tracking based on data fusion from multiple RGB-D sensors",
       "autores": [
-        "JC. NÚÑEZ",
-        "R. CABIDO",
-        "AS. MONTEMAYOR",
-        "JJ. PANTRIGO"
+        "JC. Núñez",
+        "R. Cabido",
+        "AS. Montemayor",
+        "JJ. Pantrigo"
       ],
       "ano": 2017,
       "medio": "Multimedia Tools and Applications",
@@ -101,31 +101,31 @@
     },
     {
       "id": "publicaciones-011",
-      "titulo": "A KNOWLEDGE-BASED COMPONENT LIBRARY FOR HIGH-LEVEL COMPUTER VISION TASKS",
+      "titulo": "A knowledge-based component library for high-level computer vision tasks",
       "autores": [
-        "D. FERNÁNDEZ-LÓPEZ",
-        "R. CABIDO",
-        "A. SIERRA-ALONSO",
-        "A. S. MONTEMAYOR",
-        "J. J. PANTRIGO"
+        "D. Fernández-López",
+        "R. Cabido",
+        "A. Sierra-Alonso",
+        "A. S. Montemayor",
+        "J. J. Pantrigo"
       ],
       "ano": 2014,
-      "medio": "KNOWLEDGE-BASED SYSTEMS",
+      "medio": "Knowledge-Based Systems",
       "volumen": "70",
       "paginas": "407–419",
       "enlace": "https://doi.org/10.1016/j.knosys.2014.07.017"
     },
     {
       "id": "publicaciones-012",
-      "titulo": "HUMAN ACTIVITY RECOGNITION BASED ON KINEMATIC FEATURES",
+      "titulo": "Human activity recognition based on kinematic features",
       "autores": [
-        "J. HERNANDEZ",
-        "R. CABIDO",
-        "A. S. MONTEMAYOR",
-        "J. J. PANTRIGO"
+        "J. Hernandez",
+        "R. Cabido",
+        "A. S. Montemayor",
+        "J. J. Pantrigo"
       ],
       "ano": 2014,
-      "medio": "EXPERT SYSTEMS",
+      "medio": "Expert Systems",
       "volumen": "31",
       "numero": "4",
       "paginas": "345–353",
@@ -133,16 +133,16 @@
     },
     {
       "id": "publicaciones-010",
-      "titulo": "RADAR-BASED ROAD-TRAFFIC MONITORING IN URBAN ENVIRONMENTS",
+      "titulo": "Radar-based road-traffic monitoring in urban environments",
       "autores": [
-        "J. SÁNCHEZ-ORO",
-        "D. FERNÁNDEZ-LÓPEZ",
-        "R. CABIDO",
-        "A.S. MONTEMAYOR",
-        "J.J. PANTRIGO"
+        "J. Sánchez-Oro",
+        "D. Fernández-López",
+        "R. Cabido",
+        "A.S. Montemayor",
+        "J.J. Pantrigo"
       ],
       "ano": 2013,
-      "medio": "DIGITAL SIGNAL PROCESSING",
+      "medio": "Digital Signal Processing",
       "volumen": "23",
       "numero": "1",
       "paginas": "364–374",
@@ -150,14 +150,14 @@
     },
     {
       "id": "publicaciones-008",
-      "titulo": "HIGH PERFORMANCE MEMETIC ALGORITHM PARTICLE FILTER (MAPF) FOR MULTIPLE OBJECT TRACKING ON MODERN GPUS",
+      "titulo": "High performance memetic algorithm particle filter (MAPF) for multiple object tracking on modern GPUs",
       "autores": [
-        "R. CABIDO",
-        "A. S. MONTEMAYOR",
-        "J. J. PANTRIGO"
+        "R. Cabido",
+        "A. S. Montemayor",
+        "J. J. Pantrigo"
       ],
       "ano": 2012,
-      "medio": "SOFT COMPUTING",
+      "medio": "Soft Computing",
       "volumen": "16",
       "numero": "2",
       "paginas": "217–230",
@@ -165,13 +165,13 @@
     },
     {
       "id": "publicaciones-009",
-      "titulo": "HIGH-PERFORMANCE TEMPLATE TRACKING",
+      "titulo": "High-performance template tracking",
       "autores": [
-        "R. CABIDO",
-        "A. S. MONTEMAYOR",
-        "J. J. PANTRIGO",
-        "M. M. ZARZUELA",
-        "B. R. PAYNE"
+        "R. Cabido",
+        "A. S. Montemayor",
+        "J. J. Pantrigo",
+        "M. M. Zarzuela",
+        "B. R. Payne"
       ],
       "ano": 2012,
       "medio": "Journal of Visual Communication and Image Representation",
@@ -182,16 +182,16 @@
     },
     {
       "id": "publicaciones-007",
-      "titulo": "RERBEE: ROBUST EFFICIENT REGISTRATION VIA BIFURCATIONS AND ELONGATED ELEMENTS APPLIED TO RETINAL FLUORESCEIN ANGIOGRAM SEQUENCES",
+      "titulo": "RERBEE: Robust efficient registration via bifurcations and elongated elements applied to retinal fluorescein angiogram sequences",
       "autores": [
-        "PÉREZ-ROVIRA A.",
-        "CABIDO R.",
-        "TRUCCO E.",
-        "MCKENNA S.",
-        "HUBSCHMAN J. P."
+        "Pérez-Rovira A.",
+        "Cabido R.",
+        "Trucco E.",
+        "McKenna S.",
+        "Hubschman J. P."
       ],
       "ano": 2012,
-      "medio": "IEEE TRANSACTIONS ON MEDICAL IMAGING",
+      "medio": "IEEE Transactions on Medical Imaging",
       "volumen": "31",
       "numero": "1",
       "paginas": "140–150",
@@ -199,33 +199,33 @@
     },
     {
       "id": "publicaciones-006",
-      "titulo": "GPU-BASED FAST ITERATIVE RECONSTRUCTION OF FULLY 3D PET SINOGRAMS",
+      "titulo": "GPU-based fast iterative reconstruction of fully 3D PET sinograms",
       "autores": [
-        "J. L. HERRAIZ",
-        "S. ESPAÑA",
-        "R. CABIDO",
-        "A. S. MONTEMAYOR",
-        "M. DESCO",
-        "J. J. VAQUERO",
-        "J.M. UDÍAS"
+        "J. L. Herraiz",
+        "S. España",
+        "R. Cabido",
+        "A. S. Montemayor",
+        "M. Desco",
+        "J. J. Vaquero",
+        "J.M. Udías"
       ],
       "ano": 2011,
-      "medio": "IEEE TRANSACTIONS ON NUCLEAR SCIENCE",
+      "medio": "IEEE Transactions on Nuclear Science",
       "volumen": "58(5)",
       "paginas": "2257–2263",
       "enlace": "https://doi.org/10.1109/TNS.2011.2158113"
     },
     {
       "id": "publicaciones-002",
-      "titulo": "MULTISCALE AND LOCAL SEARCH METHODS FOR REAL TIME REGION TRACKING WITH PARTICLE FILTERS: LOCAL SEARCH DRIVEN BY ADAPTIVE SCALE ESTIMATION ON GPUS",
+      "titulo": "Multiscale and local search methods for real time region tracking with particle filters: Local search driven by adaptive scale estimation on GPUs",
       "autores": [
-        "RAÚL CABIDO VALLADOLID",
-        "ANTONIO SANZ MONTEMAYOR",
-        "jUAN JOSÉ PANTRIGO FERNÁNDEZ",
-        "BRYSON R. PAYNE"
+        "Raúl Cabido Valladolid",
+        "Antonio Sanz Montemayor",
+        "Juan José Pantrigo Fernández",
+        "Bryson R. Payne"
       ],
       "ano": 2009,
-      "medio": "MACHINE VISION AND APPLICATIONS",
+      "medio": "Machine Vision and Applications",
       "volumen": "21",
       "numero": "1",
       "paginas": "43–58",
@@ -341,42 +341,42 @@
     },
     {
       "id": "publicaciones-042",
-      "titulo": "FRODRUG: A VIRTUAL SCREENING GPU ACCELERATED APPROACH FOR DRUG DISCOVERY",
+      "titulo": "FRODRUG: A virtual screening GPU accelerated approach for drug discovery",
       "autores": [
-        "S. GARCÍA",
-        "E. RAMÍREZ-APORTELA",
-        "J.I. GARZÓN",
-        "P. CHACÓN",
-        "A. S. MONTEMAYOR",
-        "R.CABIDO"
+        "S. García",
+        "E. Ramírez-Aportela",
+        "J.I. Garzón",
+        "P. Chacón",
+        "A. S. Montemayor",
+        "R.Cabido"
       ],
       "ano": 2014,
-      "medio": "22ND EUROMICRO INTERNATIONAL CONFERENCE ON PARALLEL, DISTRIBUTED, AND NETWORK-BASED PROCESSING",
+      "medio": "22nd Euromicro International Conference on Parallel, Distributed, and Network-Based Processing",
       "paginas": "594–600",
       "enlace": "https://doi.org/10.1109/PDP.2014.64"
     },
     {
       "id": "publicaciones-026",
-      "titulo": "UNA PLATAFORMA DE EVALUACIÓN DOCENTE BASADA EN EL ANÁLISIS DE OPINIONES",
+      "titulo": "Una plataforma de evaluación docente basada en el análisis de opiniones",
       "autores": [
-        "S. MONTALVO",
-        "E. G. PARDO",
-        "R. CABIDO",
-        "M. GALLEGO"
+        "S. Montalvo",
+        "E. G. Pardo",
+        "R. Cabido",
+        "M. Gallego"
       ],
       "ano": 2013,
-      "medio": "II CONGRESO INTERNACIONAL SOBRE APRENDIZAJE, INNOVACIÓN Y COMPETITIVIDAD (CINAIC 2013)",
+      "medio": "II Congreso Internacional sobre Aprendizaje, Innovación y Competitividad (CINAIC 2013)",
       "paginas": "198–203"
     },
     {
       "id": "publicaciones-024",
       "titulo": "ALSYSTEM: Autonomous Learning System in Computer Science Degrees",
       "autores": [
-        "F. GORTÁZAR",
-        "R. CABIDO",
-        "E. G. PARDO",
-        "A. DUARTE",
-        "J. F. VÉLEZ"
+        "F. Gortázar",
+        "R. Cabido",
+        "E. G. Pardo",
+        "A. Duarte",
+        "J. F. Vélez"
       ],
       "ano": 2012,
       "medio": "ICERI2012 Proceedings",
@@ -384,16 +384,16 @@
     },
     {
       "id": "publicaciones-025",
-      "titulo": "SISTEMA DESTINADO AL APRENDIZAJE AUTÓNOMO Y A LA EVALUACIÓN DE COMPETENCIAS EN LOS GRADOS DE INFORMÁTICA",
+      "titulo": "Sistema destinado al aprendizaje autónomo y a la evaluación de competencias en los grados de informática",
       "autores": [
-        "F. G. BELLAS",
-        "R. CABIDO",
-        "E. G. PARDO",
-        "A. DUARTE",
-        "J. VÉLEZ"
+        "F. G. Bellas",
+        "R. Cabido",
+        "E. G. Pardo",
+        "A. Duarte",
+        "J. Vélez"
       ],
       "ano": 2012,
-      "medio": "III JORNADAS EN INNOVACIÓN Y TIC EDUCATIVAS (JITICE 2012)",
+      "medio": "III Jornadas en Innovación y TIC Educativas (JITICE 2012)",
       "paginas": "101–104"
     },
     {
@@ -418,7 +418,7 @@
       "id": "publicaciones-005",
       "titulo": "Hybridizing Memetic Algorithms and Particle Filters for Visual Tracking on GPU",
       "autores": [
-        "R. CABIDO",
+        "R. Cabido",
         "AS. Montemayor",
         "JJ. Pantrigo"
       ],
@@ -445,29 +445,29 @@
     },
     {
       "id": "publicaciones-037",
-      "titulo": "ACELERACIÓN DE PROCEDIMIENTOS DE MEJORA LOCAL EN HARDWARE GRÁFICO PARA SEGUIMIENTO VISUAL",
+      "titulo": "Aceleración de procedimientos de mejora local en hardware gráfico para seguimiento visual",
       "autores": [
-        "RAÚL CABIDO VALLADOLID",
-        "ANTONIO SANZ MONTEMAYOR",
-        "JUAN JOSÉ PANTRIGO FERNÁNDEZ",
-        "BRYSON R. PAYNE"
+        "Raúl Cabido Valladolid",
+        "Antonio Sanz Montemayor",
+        "Juan José Pantrigo Fernández",
+        "Bryson R. Payne"
       ],
       "ano": 2009,
-      "medio": "MAEB 2009, VI CONGRESO ESPAÑOL SOBRE METAHEURISTICAS, ALGORITMOS EVOLUTIVOS Y BIOINSPIRADOS",
+      "medio": "MAEB 2009, VI Congreso Español sobre Metaheuristicas, Algoritmos Evolutivos y Bioinspirados",
       "paginas": "487–494"
     },
     {
       "id": "publicaciones-040",
-      "titulo": "FACE TRACKING USING SKIN DETECTION AND PARALLEL KERNEL BASED METHODS",
+      "titulo": "Face tracking using skin detection and parallel kernel based methods",
       "autores": [
-        "RAÚL CABIDO VALLADOLID",
-        "ANTONIO SANZ MONTEMAYOR",
-        "JUAN JOSÉ PANTRIGO FERNÁNDEZ",
-        "MARIO MARTÍNEZ ZARZUELA",
-        "BRYSON R. PAYNE"
+        "Raúl Cabido Valladolid",
+        "Antonio Sanz Montemayor",
+        "Juan José Pantrigo Fernández",
+        "Mario Martínez Zarzuela",
+        "Bryson R. Payne"
       ],
       "ano": 2009,
-      "medio": "ACM SIGGRAPH ASIA 2009",
+      "medio": "ACM SIGGRAPH Asia 2009",
       "enlace": "https://doi.org/10.1145/1666778.1666830"
     },
     {
@@ -478,8 +478,8 @@
         "S. España",
         "S. García",
         "R. Cabido",
-        "A.S.MONTEMAYOR",
-        "M. DESCO",
+        "A.S.Montemayor",
+        "M. Desco",
         "J.J. Vaquero",
         "J.M. Udías"
       ],
@@ -490,97 +490,97 @@
     },
     {
       "id": "publicaciones-039",
-      "titulo": "HIGH SPEED ARTICULATED OBJECT TRACKING USING GPUS: A PARTICLE FILTER APPROACH",
+      "titulo": "High speed articulated object tracking using GPUs: A particle filter approach",
       "autores": [
-        "RAÚL CABIDO VALLADOLID",
-        "DAVID CONCHA GÓMEZ",
-        "JUAN JOSÉ PANTRIGO",
-        "ANTONIO SANZ MONTEMAYOR"
+        "Raúl Cabido Valladolid",
+        "David Concha Gómez",
+        "Juan José Pantrigo",
+        "Antonio Sanz Montemayor"
       ],
       "ano": 2009,
-      "medio": "I-SPAN 2009, WORKSHOP ON GPU TECHNOLOGY AND APPLICATIONS",
+      "medio": "I-SPAN 2009, Workshop on GPU Technology and Applications",
       "paginas": "757–762",
       "enlace": "https://doi.org/10.1109/I-SPAN.2009.94"
     },
     {
       "id": "publicaciones-038",
-      "titulo": "PLANTILLAS PONDERADAS PARA MEJORAR LA ESTIMACIÓN EN FILTROS PROBABILÍSTICOS DE ESTIMACIÓN SECUENCIAL",
+      "titulo": "Plantillas ponderadas para mejorar la estimación en filtros probabilísticos de estimación secuencial",
       "autores": [
-        "RAÚL CABIDO VALLADOLID",
-        "ANTONIO SANZ MONTEMAYOR",
-        "JUAN JOSÉ PANTRIGO FERNÁNDEZ"
+        "Raúl Cabido Valladolid",
+        "Antonio Sanz Montemayor",
+        "Juan José Pantrigo Fernández"
       ],
       "ano": 2009,
-      "medio": "I WORKSHOP EN INFORMÁTICA INDUSTRIAL WIIND 2009"
+      "medio": "I Workshop en Informática Industrial WIIND 2009"
     },
     {
       "id": "publicaciones-036",
-      "titulo": "CLUSTER DE GPUS PARA EL APROVECHAMIENTO DE MATERIAL OBSOLETO",
+      "titulo": "Cluster de GPUs para el aprovechamiento de material obsoleto",
       "autores": [
-        "DAVID CONCHA GÓMEZ",
-        "RAÚL CABIDO VALLADOLID",
-        "ANTONIO SANZ MONTEMAYOR",
-        "MARTA BELTRÁN PARDO",
-        "ANTONIO GUZMÁN SACRISTÁN"
+        "David Concha Gómez",
+        "Raúl Cabido Valladolid",
+        "Antonio Sanz Montemayor",
+        "Marta Beltrán Pardo",
+        "Antonio Guzmán Sacristán"
       ],
       "ano": 2008,
-      "medio": "ANACAP 2008, APLICACIONES DE NUEVAS ARQUITECTURAS DE CONSUMO Y ALTAS PRESTACIONES"
+      "medio": "ANACAP 2008, Aplicaciones de Nuevas Arquitecturas de Consumo y Altas Prestaciones"
     },
     {
       "id": "publicaciones-035",
-      "titulo": "TRACKGPU: HERRAMIENTA DOCENTE DE SEGUIMIENTO VISUAL DE ALTAS PRESTACIONES",
+      "titulo": "TrackGPU: Herramienta docente de seguimiento visual de altas prestaciones",
       "autores": [
-        "RAÚL CABIDO VALLADOLID",
-        "ANTONIO SANZ MONTEMAYOR",
-        "JUAN JOSÉ PANTRIGO FERNÁNDEZ",
-        "BRYSON R. PAYNE"
+        "Raúl Cabido Valladolid",
+        "Antonio Sanz Montemayor",
+        "Juan José Pantrigo Fernández",
+        "Bryson R. Payne"
       ],
       "ano": 2008,
-      "medio": "ANACAP 2008, APLICACIONES DE NUEVAS ARQUITECTURAS DE CONSUMO Y ALTAS PRESTACIONES"
+      "medio": "ANACAP 2008, Aplicaciones de Nuevas Arquitecturas de Consumo y Altas Prestaciones"
     },
     {
       "id": "publicaciones-034",
-      "titulo": "LOCAL SEARCH PARTICLE FILTER FOR A VIDEO SURVEILLANCE SYSTEM",
+      "titulo": "Local search particle filter for a video surveillance system",
       "autores": [
-        "ÁNGEL SÁNCHEZ CALLE",
-        "RAÚL CABIDO VALLADOLID",
-        "JUAN JOSÉ PANTRIGO FERNÁNDEZ",
-        "ANTONIO SANZ MONTEMAYOR",
-        "JULIO GUTIERREZ RÍOS",
-        "FELIPE FERNANDEZ HERNANDEZ"
+        "Ángel Sánchez Calle",
+        "Raúl Cabido Valladolid",
+        "Juan José Pantrigo Fernández",
+        "Antonio Sanz Montemayor",
+        "Julio Gutierrez Ríos",
+        "Felipe Fernandez Hernandez"
       ],
       "ano": 2007,
-      "medio": "2ND INTERNATIONAL SYMPOSIUM ON UBIQUITOUS COMPUTING & AMBIENT INTELLIGENCE (UCAMI 2007)"
+      "medio": "2nd International Symposium on Ubiquitous Computing & Ambient Intelligence (UCAMI 2007)"
     },
     {
       "id": "publicaciones-033",
-      "titulo": "BANDWIDTH-IMPROVED GPU PARTICLE FILTER FOR VISUAL TRACKING",
+      "titulo": "Bandwidth-improved GPU particle filter for visual tracking",
       "autores": [
-        "ANTONIO SANZ MONTEMAYOR",
-        "RAÚL CABIDO VALLADOLID",
-        "JUAN JOSÉ PANTRIGO FERNÁNDEZ",
-        "BRYSON R. PAYNE"
+        "Antonio Sanz Montemayor",
+        "Raúl Cabido Valladolid",
+        "Juan José Pantrigo Fernández",
+        "Bryson R. Payne"
       ],
       "ano": 2006,
-      "medio": "SIACG 2006, 3RD IBERO-AMERICAN SYMPOSIUM ON COMPUTER GRAPHICS"
+      "medio": "SIACG 2006, 3rd Ibero-American Symposium on Computer Graphics"
     },
     {
       "id": "publicaciones-032",
-      "titulo": "FUZZY MOTION DETECTOR BASED ON 2D CONVOLUTIONS FOR DEINTERLACING USING GRAPHICS CARDS",
+      "titulo": "Fuzzy motion detector based on 2D convolutions for deinterlacing using graphics cards",
       "autores": [
-        "ANTONIO SANZ MONTEMAYOR",
-        "FELIPE FERNÁNDEZ HERNÁNDEZ",
-        "JULIO GUTIERREZ RIOS",
-        "RAÚL CABIDO VALLADOLID",
-        "ÁNGEL SÁNCHEZ CALLE"
+        "Antonio Sanz Montemayor",
+        "Felipe Fernández Hernández",
+        "Julio Gutierrez Rios",
+        "Raúl Cabido Valladolid",
+        "Ángel Sánchez Calle"
       ],
       "ano": 2006,
-      "medio": "IPMU 2006, INFORMATION PROCESSING AND MANAGEMENT OF UNCERTAINTY IN KNOWLEDGE-BASED SYSTEMS",
+      "medio": "IPMU 2006, Information Processing and Management of Uncertainty in Knowledge-Based Systems",
       "paginas": "874–881"
     },
     {
       "id": "publicaciones-001",
-      "titulo": "A LOW-LEVEL HYBRIDIZATION BETWEEN MEMETIC ALGORITHM AND VNS FOR THE MAX-CUT PROBLEM",
+      "titulo": "A low-level hybridization between memetic algorithm and VNS for the Max-Cut problem",
       "autores": [
         "Abraham Duarte Muñoz",
         "Ángel Sánchez Calle",
@@ -588,33 +588,33 @@
         "Raúl Cabido Valladolid"
       ],
       "ano": 2005,
-      "medio": "ACM GENETIC AND EVOLUTIONARY COMPUTATION CONFERENCE (GECCO 2005)",
+      "medio": "ACM Genetic and Evolutionary Computation Conference (GECCO 2005)",
       "paginas": "999–1006",
       "enlace": "https://doi.org/10.1145/1068009.1068178"
     },
     {
       "id": "publicaciones-031",
-      "titulo": "HIGH-PERFORMANCE VNS FOR THE MAX-CUT PROBLEM USING COMMODITY GRAPHICS HARDWARE",
+      "titulo": "High-performance VNS for the Max-Cut problem using commodity graphics hardware",
       "autores": [
-        "ANTONIO SANZ MONTEMAYOR",
-        "ABRAHAM DUARTE MUÑOZ",
-        "JUAN JOSÉ PANTRIGO FERNÁNDEZ",
-        "RAÚL CABIDO VALLADOLID"
+        "Antonio Sanz Montemayor",
+        "Abraham Duarte Muñoz",
+        "Juan José Pantrigo Fernández",
+        "Raúl Cabido Valladolid"
       ],
       "ano": 2005,
-      "medio": "XVIII MINI EURO CONFERENCE ON VNS"
+      "medio": "XVIII Mini Euro Conference on VNS"
     },
     {
       "id": "publicaciones-030",
-      "titulo": "PROCESAMIENTO DE FLUJOS DE VIDEO MEDIANTE HARDWARE GRÁFICO DE CONSUMO",
+      "titulo": "Procesamiento de flujos de video mediante hardware gráfico de consumo",
       "autores": [
-        "ANTONIO SANZ MONTEMAYOR",
-        "RAÚL CABIDO VALLADOLID",
-        "JUAN JOSÉ PANTRIGO FERNÁNDEZ",
-        "ÁNGEL SÁNCHEZ CALLE"
+        "Antonio Sanz Montemayor",
+        "Raúl Cabido Valladolid",
+        "Juan José Pantrigo Fernández",
+        "Ángel Sánchez Calle"
       ],
       "ano": 2005,
-      "medio": "XV CONFERENCIA ESPAÑOLA DE INFORMÁTICA GRÁFICA (CEIG 2005), INTEGRADA EN EL I CONGRESO ESPAÑOL DE INFORMÁTICA (CEDI 2005)",
+      "medio": "XV Conferencia Española de Informática Gráfica (CEIG 2005), integrada en el I Congreso Español de Informática (CEDI 2005)",
       "paginas": "256–260"
     }
   ],
@@ -635,32 +635,32 @@
     },
     {
       "id": "publicaciones-023",
-      "titulo": "ONBOARD VISION SYSTEM FOR BUS LANE MONITORING",
+      "titulo": "Onboard vision system for bus lane monitoring",
       "autores": [
-        "D. FERNÁNDEZ-LÓPEZ",
-        "A. S. MONTEMAYOR",
-        "J.J PANTRIGO",
-        "M. L. DELGADO",
-        "R. CABIDO"
+        "D. Fernández-López",
+        "A. S. Montemayor",
+        "J.J Pantrigo",
+        "M. L. Delgado",
+        "R. Cabido"
       ],
       "ano": 2013,
-      "medio": "NATURAL AND ARTIFICIAL COMPUTATION IN ENGINEERING AND MEDICAL APPLICATIONS",
+      "medio": "Natural and Artificial Computation in Engineering and Medical Applications",
       "volumen": "7931",
       "paginas": "286–295",
       "enlace": "https://doi.org/10.1007/978-3-642-38622-0_30"
     },
     {
       "id": "publicaciones-022",
-      "titulo": "URBAN TRAFFIC SURVEILLANCE IN SMART CITIES USING RADAR IMAGES",
+      "titulo": "Urban traffic surveillance in smart cities using radar images",
       "autores": [
-        "D. FERNÁNDEZ-LÓPEZ",
-        "J. SÁNCHEZ-ORO",
-        "R. CABIDO",
-        "A.S. MONTEMAYOR",
-        "J.J. PANTRIGO"
+        "D. Fernández-López",
+        "J. Sánchez-Oro",
+        "R. Cabido",
+        "A.S. Montemayor",
+        "J.J. Pantrigo"
       ],
       "ano": 2013,
-      "medio": "NATURAL AND ARTIFICIAL COMPUTATION IN ENGINEERING AND MEDICAL APPLICATIONS",
+      "medio": "Natural and Artificial Computation in Engineering and Medical Applications",
       "volumen": "7931",
       "paginas": "296–305",
       "enlace": "https://doi.org/10.1007/978-3-642-38622-0_31"
@@ -669,65 +669,65 @@
       "id": "publicaciones-021",
       "titulo": "A Survey on the GPU Computing Revolution",
       "autores": [
-        "M. MARTÍNEZ ZARZUELA",
-        "R. CABIDO",
-        "A. S. MONTEMAYOR",
-        "F. J. DIAZ"
+        "M. Martínez Zarzuela",
+        "R. Cabido",
+        "A. S. Montemayor",
+        "F. J. Diaz"
       ],
       "ano": 2011,
-      "medio": "COMPUTER GRAPHICS",
+      "medio": "Computer Graphics",
       "paginas": "137–162"
     },
     {
       "id": "publicaciones-020",
-      "titulo": "ESTUDIO DE REDUCCIONES DE STREAMS SOBRE TARJETAS GRÁFICAS",
+      "titulo": "Estudio de reducciones de streams sobre tarjetas gráficas",
       "autores": [
-        "RAÚL CABIDO VALLADOLID",
-        "ANTONIO SANZ MONTEMAYOR"
+        "Raúl Cabido Valladolid",
+        "Antonio Sanz Montemayor"
       ],
       "ano": 2006,
-      "medio": "SSI'06 I SEMINARIO SOBRE SISTEMAS INTELIGENTES 2006",
+      "medio": "SSI'06 I Seminario sobre Sistemas Inteligentes 2006",
       "paginas": "75–81"
     },
     {
       "id": "publicaciones-019",
-      "titulo": "HARDWARE-ACCELERATED TEMPLATE MATCHING",
+      "titulo": "Hardware-accelerated template matching",
       "autores": [
-        "RAÚL CABIDO VALLADOLID",
-        "ANTONIO SANZ MONTEMAYOR",
-        "ÁNGEL SÁNCHEZ CALLE"
+        "Raúl Cabido Valladolid",
+        "Antonio Sanz Montemayor",
+        "Ángel Sánchez Calle"
       ],
       "ano": 2005,
-      "medio": "PATTERN RECOGNITION AND IMAGE ANALYSIS",
+      "medio": "Pattern Recognition and Image Analysis",
       "volumen": "3522",
       "paginas": "691–698",
       "enlace": "https://doi.org/10.1007/11492429_83"
     },
     {
       "id": "publicaciones-018",
-      "titulo": "SCATTER SEARCH PARTICLE FILTER FOR 2D REAL-TIME HANDS AND FACE TRACKING",
+      "titulo": "Scatter search particle filter for 2D real-time hands and face tracking",
       "autores": [
-        "JUAN JOSÉ PANTRIGO FERNÁNDEZ",
-        "ANTONIO SANZ MONTEMAYOR",
-        "RAÚL CABIDO VALLADOLID"
+        "Juan José Pantrigo Fernández",
+        "Antonio Sanz Montemayor",
+        "Raúl Cabido Valladolid"
       ],
       "ano": 2005,
-      "medio": "IMAGE ANALYSIS AND PROCESSING",
+      "medio": "Image Analysis and Processing",
       "volumen": "3617",
       "paginas": "953–960",
       "enlace": "https://doi.org/10.1007/11553595_117"
     },
     {
       "id": "publicaciones-017",
-      "titulo": "SCATTER SEARCH PARTICLE FILTER TO SOLVE THE DYNAMIC TRAVELLING SALESMAN PROBLEM",
+      "titulo": "Scatter search particle filter to solve the dynamic travelling salesman problem",
       "autores": [
-        "JUAN JOSÉ PANTRIGO FERNÁNDEZ",
-        "ABRAHAM DUARTE MUÑOZ",
-        "ÁNGEL SÁNCHEZ CALLE",
-        "RAÚL CABIDO VALLADOLID"
+        "Juan José Pantrigo Fernández",
+        "Abraham Duarte Muñoz",
+        "Ángel Sánchez Calle",
+        "Raúl Cabido Valladolid"
       ],
       "ano": 2005,
-      "medio": "EVOLUTIONARY COMPUTATION IN COMBINATORIAL OPTIMIZATION",
+      "medio": "Evolutionary Computation in Combinatorial Optimization",
       "volumen": "3448",
       "paginas": "177–189",
       "enlace": "https://doi.org/10.1007/978-3-540-31996-2_17"
