@@ -1,0 +1,393 @@
+{
+  "courses": {
+    "Undergraduate courses": [
+      {
+        "title": "Advanced Graphics Processors",
+        "programs": [
+          {
+            "name": "BSc in Video Game Design and Development"
+          },
+          {
+            "name": "Dual degree in Video Game Design and Development and Computer Engineering"
+          }
+        ]
+      },
+      {
+        "title": "Machine Learning I",
+        "programs": [
+          {
+            "name": "BSc in Artificial Intelligence"
+          }
+        ]
+      },
+      {
+        "title": "Programming Languages",
+        "programs": [
+          {
+            "name": "BSc in Computer Engineering"
+          },
+          {
+            "name": "Dual degree in Informatics Engineering and Computer Engineering"
+          }
+        ]
+      },
+      {
+        "title": "Robotics",
+        "programs": [
+          {
+            "name": "BSc in Artificial Intelligence"
+          }
+        ]
+      },
+      {
+        "title": "Advanced Programming",
+        "programs": [
+          {
+            "name": "BSc in Cybersecurity Engineering"
+          },
+          {
+            "name": "BSc in Video Game Design and Development"
+          }
+        ]
+      },
+      {
+        "title": "Embedded Systems Design",
+        "programs": [
+          {
+            "name": "BSc in Computer Engineering"
+          }
+        ]
+      },
+      {
+        "title": "Human–Computer Interaction",
+        "programs": [
+          {
+            "name": "BSc in Computer Engineering"
+          },
+          {
+            "name": "BSc in Informatics Engineering"
+          }
+        ]
+      },
+      {
+        "title": "Data Structures",
+        "programs": [
+          {
+            "name": "BSc in Informatics Engineering"
+          },
+          {
+            "name": "BSc in Informatics Engineering (online)"
+          }
+        ]
+      },
+      {
+        "title": "Programming Paradigms",
+        "programs": [
+          {
+            "name": "BSc in Software Engineering"
+          }
+        ]
+      },
+      {
+        "title": "C/C++ Programming",
+        "programs": [
+          {
+            "name": "Undergraduate elective"
+          }
+        ]
+      },
+      {
+        "title": "Data and Information Structures",
+        "programs": [
+          {
+            "name": "Technical Engineering in Computer Systems"
+          }
+        ]
+      }
+    ],
+    "Master’s courses": [
+      {
+        "title": "Introduction to Research in Computer Vision",
+        "programs": [
+          {
+            "name": "MSc in Computer Vision"
+          }
+        ]
+      },
+      {
+        "title": "Software Tools for Image Processing",
+        "programs": [
+          {
+            "name": "MSc in Computer Vision"
+          }
+        ]
+      },
+      {
+        "title": "Parallel and High-Performance Programming",
+        "programs": [
+          {
+            "name": "MSc in Informatics Engineering"
+          }
+        ]
+      },
+      {
+        "title": "Industrial and Commercial Applications",
+        "programs": [
+          {
+            "name": "MSc in Computer Vision"
+          }
+        ]
+      },
+      {
+        "title": "Digital Image Processing",
+        "programs": [
+          {
+            "name": "MSc in Computer Vision"
+          }
+        ]
+      },
+      {
+        "title": "Dynamic Vision",
+        "programs": [
+          {
+            "name": "MSc in Computer Vision"
+          }
+        ]
+      }
+    ]
+  },
+  "supervision": {
+    "Doctoral dissertations": [
+      {
+        "title": "Synthetic data generation in medical microscopy imaging and its application to machine learning system parameterization",
+        "year": "2026",
+        "author": "Daniel Hernández Ferrándiz",
+        "co_supervisors": [
+          "Juan José Pantrigo Fernández"
+        ],
+        "industrial_doctorate": true
+      },
+      {
+        "title": "Visual tracking of humans: Performance analysis, optimization, and application",
+        "year": "2022",
+        "author": "David Concha Gómez",
+        "co_supervisors": [
+          "Antonio Sanz Montemayor"
+        ]
+      },
+      {
+        "title": "Human motion analysis using RGB-D devices",
+        "year": "2019",
+        "author": "Juan Carlos Núñez Moreno",
+        "co_supervisors": [
+          "José Francisco Vélez Serrano"
+        ],
+        "industrial_doctorate": true
+      },
+      {
+        "title": "Optimization of fitting processes in electron microscopy and virtual protein screening on graphics architectures",
+        "year": "2015",
+        "author": "Santiago García Sánchez",
+        "co_supervisors": [
+          "Pablo Chacón Montes",
+          "Antonio Sanz Montemayor"
+        ]
+      }
+    ],
+    "Master’s theses": [
+      {
+        "title": "Classification of cyanobacterial genera using hyperspectral imaging",
+        "year": "2026",
+        "program": "MSc in Computer Vision",
+        "co_supervisors": [
+          "Alfredo Cuesta Infante"
+        ]
+      },
+      {
+        "title": "A real-time person re-identification system with a self-adaptive gallery for open-world scenarios",
+        "year": "2025",
+        "program": "MSc in Computer Vision"
+      },
+      {
+        "title": "An automated system for posture correction during physical activity",
+        "year": "2023",
+        "program": "MSc in Computer Vision",
+        "co_supervisors": [
+          "María del Soto Montalvo Herranz"
+        ]
+      },
+      {
+        "title": "Smart retail: Quality monitoring in brick-and-mortar stores",
+        "year": "2023",
+        "program": "MSc in Computer Vision",
+        "co_supervisors": [
+          "Daniel Hernández Ferrándiz"
+        ]
+      },
+      {
+        "title": "Automatic classification of sports videos",
+        "year": "2023",
+        "program": "MSc in Computer Vision",
+        "co_supervisors": [
+          "María del Soto Montalvo Herranz"
+        ]
+      },
+      {
+        "title": "Methodology, architecture, and production deployment of models for semantic segmentation of water in images",
+        "year": "2023",
+        "program": "MSc in Computer Vision"
+      },
+      {
+        "title": "Searching for similar plays in sports events",
+        "year": "2022",
+        "program": "MSc in Computer Vision",
+        "co_supervisors": [
+          "Juan Carlos Núñez Moreno"
+        ]
+      },
+      {
+        "title": "Similarity search applied to football sequences",
+        "year": "2022",
+        "program": "MSc in Computer Vision",
+        "co_supervisors": [
+          "Juan Carlos Núñez Moreno"
+        ]
+      },
+      {
+        "title": "A computer vision system for olive selection",
+        "year": "2021",
+        "program": "MSc in Computer Vision",
+        "co_supervisors": [
+          "María del Soto Montalvo Herranz"
+        ]
+      },
+      {
+        "title": "People counting in large open spaces",
+        "year": "2020",
+        "program": "MSc in Computer Vision"
+      },
+      {
+        "title": "GoalNet: Identifying goal-scoring sequences in football matches",
+        "year": "2019",
+        "program": "MSc in Computer Vision"
+      },
+      {
+        "title": "Applying instance segmentation networks to building detection and segmentation in satellite imagery",
+        "year": "2018",
+        "program": "MSc in Computer Vision"
+      },
+      {
+        "title": "Building detection and segmentation in satellite imagery",
+        "year": "2018",
+        "program": "MSc in Computer Vision"
+      },
+      {
+        "title": "Deep learning for detecting the number of lanes and identifying the current lane",
+        "year": "2018",
+        "program": "MSc in Computer Vision",
+        "co_supervisors": [
+          "Juan Carlos Núñez Moreno"
+        ]
+      },
+      {
+        "title": "Uav Recognition By Trajectory Analysis Using Temporal Neural Networks",
+        "year": "2018",
+        "program": "MSc in Computer Vision"
+      },
+      {
+        "title": "GPU-accelerated plane segmentation in point clouds derived from aerial imagery",
+        "year": "2017",
+        "program": "MSc in Computer Vision"
+      },
+      {
+        "title": "Real-time vehicle detection using deep learning",
+        "year": "2017",
+        "program": "MSc in Computer Vision"
+      },
+      {
+        "title": "Dual vocational training: Key considerations for small and medium-sized enterprises",
+        "year": "2014",
+        "program": "Master’s in Secondary Education"
+      },
+      {
+        "title": "Using educational software in vocational education and training: Developing mathematical and learning-to-learn competencies in students with learning difficulties",
+        "year": "2014",
+        "program": "Master’s in Secondary Education"
+      },
+      {
+        "title": "Analysis and evaluation of the proper and comprehensive use of virtual platforms in an educational institution",
+        "year": "2014",
+        "program": "Master’s in Secondary Education"
+      },
+      {
+        "title": "Implementing methodological changes to improve learning in the electricity unit in the second year of compulsory secondary education",
+        "year": "2014",
+        "program": "Master’s in Secondary Education"
+      },
+      {
+        "title": "Articulated tracking with multiple Kinect sensors",
+        "year": "2013",
+        "program": "MSc in Computer Vision",
+        "co_supervisors": [
+          "Antonio Sanz Montemayor"
+        ]
+      },
+      {
+        "title": "Recognition and correction of physical activities using Kinect",
+        "year": "2013",
+        "program": "MSc in Computer Vision",
+        "co_supervisors": [
+          "Antonio Sanz Montemayor"
+        ]
+      },
+      {
+        "title": "Computational analysis and GPU acceleration of the PCA algorithm for face recognition problems",
+        "year": "2013",
+        "program": "MSc in Computer Vision",
+        "co_supervisors": [
+          "Antonio Sanz Montemayor"
+        ]
+      },
+      {
+        "title": "GPU-based multi-region evaluation and its application to articulated object tracking",
+        "year": "2011",
+        "program": "MSc in Computer Vision",
+        "co_supervisors": [
+          "Antonio Sanz Montemayor"
+        ]
+      },
+      {
+        "title": "Image segmentation on GPUs: A genetic algorithm approach",
+        "year": "2011",
+        "program": "MSc in Computer Vision",
+        "co_supervisors": [
+          "Norberto Malpica"
+        ]
+      },
+      {
+        "title": "Safe bus: Detection of abandoned objects",
+        "year": "2011",
+        "program": "MSc in Computer Vision",
+        "co_supervisors": [
+          "Juan José Pantrigo"
+        ]
+      },
+      {
+        "title": "Bus lane departure detection on low-performance platforms",
+        "year": "2011",
+        "program": "MSc in Computer Vision",
+        "co_supervisors": [
+          "Antonio Sanz Montemayor"
+        ]
+      },
+      {
+        "title": "Human activity recognition based on visual tracking",
+        "year": "2011",
+        "program": "MSc in Computer Vision",
+        "co_supervisors": [
+          "Juan José Pantrigo"
+        ]
+      }
+    ]
+  }
+}
