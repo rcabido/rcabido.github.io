@@ -14,7 +14,9 @@
       "fecha_publicacion": "2026-02-01",
       "volumen": "274",
       "numero_articulo": "109132",
-      "enlace": "https://doi.org/10.1016/j.cmpb.2025.109132"
+      "enlace": "https://doi.org/10.1016/j.cmpb.2025.109132",
+      "url_codigo": "https://github.com/dhernandezgit/AndroGen",
+      "url_resultados_visuales": "https://dhernandezgit.github.io/AndroGen/"
     },
     {
       "id": "publicaciones-044",
@@ -29,7 +31,9 @@
       "fecha_publicacion": "2025-05-01",
       "volumen": "271",
       "numero_articulo": "126614",
-      "enlace": "https://doi.org/10.1016/j.eswa.2025.126614"
+      "enlace": "https://doi.org/10.1016/j.eswa.2025.126614",
+      "url_codigo": "https://github.com/dhernandezgit/APSDGfTLBSAS",
+      "url_resultados_visuales": "https://dhernandezgit.github.io/APSDGfTLBSAS/"
     },
     {
       "id": "publicaciones-016",

@@ -34,6 +34,12 @@ author_profile: true
             {{ publication.volumen | escape }}{% endif %}{% if publication.numero %} ({{ publication.numero | escape }}){% endif %}{% if publication.paginas %},
             pp. {{ publication.paginas | escape }}{% endif %}{% if publication.numero_articulo %},
             article {{ publication.numero_articulo | escape }}{% endif %} ({{ publication.ano }}).
+          {% if publication.url_codigo or publication.url_resultados_visuales %}
+            <br>
+            {% if publication.url_codigo %}<a href="{{ publication.url_codigo | escape }}">Code repository</a>{% endif %}
+            {% if publication.url_codigo and publication.url_resultados_visuales %} · {% endif %}
+            {% if publication.url_resultados_visuales %}<a href="{{ publication.url_resultados_visuales | escape }}">Visual results</a>{% endif %}
+          {% endif %}
         </li>
       {% endfor %}
     </ul>
