@@ -1,6 +1,8 @@
 ---
 permalink: /
 title: "About me"
+seo_title: "Raúl Cabido Valladolid | Computer Vision & AI"
+description: "Raúl Cabido Valladolid, associate professor at Universidad Rey Juan Carlos. Explore his research, publications, and projects in computer vision and AI."
 author_profile: true
 redirect_from:
   - /about/
