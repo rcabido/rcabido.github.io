@@ -1,7 +1,7 @@
 [
   {
     "id": "proyectos-020",
-    "title": "Reconocimiento de biocontaminantes emergentes en agua mediante visión artificial y deep learning",
+    "title": "Detection of emerging biological contaminants in water using computer vision and deep learning",
     "funder": "Spanish State Research Agency",
     "role": "Co-Principal Investigator",
     "start": "2025-09-01",
@@ -9,7 +9,7 @@
   },
   {
     "id": "proyectos-021",
-    "title": "Simulación eficiente de fuentes móviles de NOx mediante Box-sources en gemelos digitales de microclimas urbanos",
+    "title": "Efficient simulation of mobile NOx sources using box sources in urban microclimate digital twins",
     "funder": "Universidad Rey Juan Carlos",
     "role": "Research team member",
     "start": "2025-01-01",
@@ -17,7 +17,7 @@
   },
   {
     "id": "proyectos-022",
-    "title": "Convenio plurianual Comunidad de Madrid–URJC para el sistema regional de investigación científica e innovación tecnológica · Línea 4 Innovación OTRIs",
+    "title": "Multi-year agreement between the Community of Madrid and Universidad Rey Juan Carlos for the regional system for scientific research and technological innovation · Line 4: Innovation in research results transfer offices (OTRIs)",
     "funder": "Community of Madrid",
     "role": "Research team member",
     "start": "2023-02-03",
@@ -25,7 +25,7 @@
   },
   {
     "id": "proyectos-019",
-    "title": "Procesamiento del Lenguaje Natural y Deep Learning aplicado al diagnóstico de infección por VIH",
+    "title": "Natural language processing and deep learning for diagnosing HIV infection",
     "funder": "Universidad Rey Juan Carlos",
     "role": "Research team member",
     "start": "2023-01-01",
@@ -33,7 +33,7 @@
   },
   {
     "id": "proyectos-017",
-    "title": "Gemelo Digital de Alta Fidelidad de las Fuentes Móviles de Contaminantes en Ciudades",
+    "title": "A high-fidelity digital twin of mobile pollution sources in cities",
     "funder": "Spanish State Research Agency",
     "role": "Research team member",
     "start": "2022-12-01",
@@ -41,7 +41,7 @@
   },
   {
     "id": "proyectos-018",
-    "title": "Ojos inteligentes para gemelos digitales",
+    "title": "Smart eyes for digital twins",
     "funder": "Spanish State Research Agency",
     "role": "Co-Principal Investigator",
     "start": "2022-09-01",
@@ -49,7 +49,7 @@
   },
   {
     "id": "proyectos-013",
-    "title": "Ojos inteligentes para ciudades inteligentes",
+    "title": "Smart eyes for smart cities",
     "funder": "Ministry of Economic Affairs and Digital Transformation",
     "role": "Research team member",
     "start": "2019-01-01",
@@ -65,7 +65,7 @@
   },
   {
     "id": "proyectos-008",
-    "title": "Inteligencia artificial y métodos matemáticos avanzados para el reconocimiento automático de actividades humanas en sistemas de inteligencia ambiental",
+    "title": "Artificial intelligence and advanced mathematical methods for automatic human activity recognition in ambient intelligence systems",
     "funder": "Ministry of Economy and Competitiveness",
     "role": "Collaborating researcher",
     "start": "2016-01-01",
@@ -81,7 +81,7 @@
   },
   {
     "id": "proyectos-007",
-    "title": "Seguimiento Acelerado de Múltiples Objetos Articulados en 3D",
+    "title": "Accelerated tracking of multiple articulated objects in 3D",
     "funder": "Ministry of Economy and Competitiveness",
     "role": "Collaborating researcher",
     "start": "2012-01-01",
@@ -89,7 +89,7 @@
   },
   {
     "id": "proyectos-002",
-    "title": "MA2VICMR - MEJORANDO EL ACCESO, EL ANÁLISIS Y LA VISIBILIDAD DE LA INFORMACIÓN Y LOS CONTENIDOS MULTILINGÜES Y MULTIMEDIA EN RED PARA LA COMUNIDAD DE MADRID",
+    "title": "MA2VICMR – Improving access to, analysis of, and visibility of multilingual and multimedia content online for the Community of Madrid",
     "funder": "European Social Fund and the Community of Madrid",
     "role": "Collaborating researcher",
     "start": "2010-01-01",
@@ -97,7 +97,7 @@
   },
   {
     "id": "proyectos-004",
-    "title": "INTELIGENCIA AMBIENTAL PARA SU INTEGRACIÓN EN SISTEMAS DE COMPUTACIÓN CON PALABRAS Y PERCEPCIONES.",
+    "title": "Ambient intelligence for integration into systems for computing with words and perceptions",
     "funder": "Ministry of Economy and Competitiveness",
     "role": "Collaborating researcher",
     "start": "2009-01-01",
@@ -105,7 +105,7 @@
   },
   {
     "id": "proyectos-009",
-    "title": "V-ATRAP: VIDEOVIGILANCIA ASISTIDA EN TIEMPO REAL MEDIANTE HARDWARE DE ALTAS PRESTACIONES",
+    "title": "V-ATRAP: Assisted real-time video surveillance using high-performance hardware",
     "funder": "Universidad Rey Juan Carlos and the Community of Madrid",
     "role": "Collaborating researcher",
     "start": "2008-01-01",
@@ -113,7 +113,7 @@
   },
   {
     "id": "proyectos-001",
-    "title": "RECONOCIMIENTO AUTOMÁTICO DE EXPRESIONES FACIALES Y ESTADOS ANÍMICOS PARA EL DESARROLLO DE INTERFACES INTELIGENTES",
+    "title": "Automatic recognition of facial expressions and emotional states for the development of intelligent interfaces",
     "funder": "Universidad Rey Juan Carlos and the Community of Madrid",
     "role": "Collaborating researcher",
     "start": "2005-12-20",
@@ -121,7 +121,7 @@
   },
   {
     "id": "proyectos-006",
-    "title": "HIBRIDACIÓN DE TÉCNICAS DE SOFT-COMPUTING Y COMPUTACIÓN CON PALABRAS Y PERCEPCIONES VISUALES",
+    "title": "Hybridizing soft computing techniques with computing with words and visual perceptions",
     "funder": "Ministry of Education and Science",
     "role": "Full-time research hire",
     "start": "2005-12-01",
@@ -129,7 +129,7 @@
   },
   {
     "id": "proyectos-005",
-    "title": "RECONOCIMIENTO DE ESCRITURA MANUSCRITA BASADA EN LA EXTRACCIÓN DE TRAZOS MEDIANTE ENFOQUE CONEXIONISTA",
+    "title": "Handwriting recognition based on stroke extraction using a connectionist approach",
     "funder": "Ministry of Education and Science",
     "role": "Full-time research hire",
     "start": "2004-08-01",

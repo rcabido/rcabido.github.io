@@ -54,26 +54,17 @@
   ],
   "Projects": [
     {
-      "id": "transferencia-033",
-      "title": "Investigación multidisciplinar sobre la efectividad del sistema de alertas de alergia a medicamentos en el ámbito de un hospital universitario",
+      "id": "transferencia-038",
+      "title": "Multidisciplinary study of the effectiveness of a drug allergy alert system in a university hospital",
       "kind": "Research contract",
       "role": "Co-Principal Investigator",
-      "date": "2025-06-17",
+      "date": "2024-09-25",
       "end": "2025-10-16",
       "partner": "Fundación de la Sociedad Española de Alergología e Inmunología Clínica para el Fomento de la Investigación"
     },
     {
-      "id": "transferencia-038",
-      "title": "Investigación multidisciplinar sobre la efectividad del sistema de alertas de alergia a medicamentos en el ámbito de un hospital universitario",
-      "kind": "Research contract",
-      "role": "Co-Principal Investigator",
-      "date": "2024-09-25",
-      "end": "2025-09-24",
-      "partner": "Fundación de la Sociedad Española de Alergología e Inmunología Clínica para el Fomento de la Investigación"
-    },
-    {
       "id": "transferencia-036",
-      "title": "Investigación de técnicas para el reconocimiento automático del ruido mecánico percibido por los pasajeros de un automóvil",
+      "title": "Research on techniques for automatic recognition of mechanical noise perceived by car passengers",
       "kind": "Research contract",
       "role": "Research team member",
       "date": "2021-07-29",
@@ -82,7 +73,7 @@
     },
     {
       "id": "transferencia-030",
-      "title": "Integración de métodos de inteligencia artificial y realidad mixta para la mejora de la percepción y navegación de personas con baja visión en entornos urbanos",
+      "title": "Integration of artificial intelligence and mixed reality methods to improve perception and navigation for people with low vision in urban environments",
       "kind": "Research contract",
       "role": "Research team member",
       "date": "2021-02-04",
@@ -91,7 +82,7 @@
     },
     {
       "id": "transferencia-034",
-      "title": "Desarrollo de sistemas de visión artificial inteligentes aplicados a la transformación tecnológica del sector de valorización de residuos para la implantación de una economía circular efectiva en la industria",
+      "title": "Development of intelligent computer vision systems to modernize the waste recovery sector and support an effective circular economy in industry",
       "kind": "Research contract",
       "role": "Co-Principal Investigator",
       "date": "2021-01-29",
@@ -100,7 +91,7 @@
     },
     {
       "id": "transferencia-029",
-      "title": "Consultoría Traducción LSE",
+      "title": "Consultancy on Spanish Sign Language (LSE) translation",
       "kind": "Research contract",
       "role": "Co-Principal Investigator",
       "date": "2020-05-22",
@@ -109,7 +100,7 @@
     },
     {
       "id": "transferencia-035",
-      "title": "Proyecto para contar individuos en grandes espacios abiertos",
+      "title": "People counting in large open spaces",
       "kind": "Research contract",
       "role": "Co-Principal Investigator",
       "date": "2019-12-20",
@@ -118,7 +109,7 @@
     },
     {
       "id": "transferencia-004",
-      "title": "SIP2.0: CÁLCULO ACELERADO DE MAPAS DE PROFUNDIDAD PARA PRODUCCIÓN 3D",
+      "title": "SIP2.0: Accelerated depth map computation for 3D production",
       "kind": "Research contract",
       "role": "Collaborating researcher",
       "date": "2012-01-20",
@@ -127,7 +118,7 @@
     },
     {
       "id": "transferencia-003",
-      "title": "PARALELIZACIÓN DE ALGORITMOS DE PROCESADO DE IMÁGENES",
+      "title": "Parallelization of image processing algorithms",
       "kind": "Research contract",
       "role": "Collaborating researcher",
       "date": "2010-09-01",
@@ -136,7 +127,7 @@
     },
     {
       "id": "transferencia-002",
-      "title": "EMPLEO DE PROCESAMIENTO GPU APLICADO A COMPUTACIÓN MASIVA DE DATOS",
+      "title": "GPU processing for large-scale data computing",
       "kind": "Research contract",
       "role": "Collaborating researcher",
       "date": "2010-01-01",
