@@ -201,12 +201,14 @@
         "program": "MSc in Computer Vision",
         "co_supervisors": [
           "Alfredo Cuesta Infante"
-        ]
+        ],
+        "author": "Tarek Elshami Ahmed"
       },
       {
         "title": "A real-time person re-identification system with a self-adaptive gallery for open-world scenarios",
         "year": "2025",
-        "program": "MSc in Computer Vision"
+        "program": "MSc in Computer Vision",
+        "author": "Javier Martinez Madruga"
       },
       {
         "title": "An automated system for posture correction during physical activity",
@@ -214,7 +216,8 @@
         "program": "MSc in Computer Vision",
         "co_supervisors": [
           "María del Soto Montalvo Herranz"
-        ]
+        ],
+        "author": "Igor García González"
       },
       {
         "title": "Smart retail: Quality monitoring in brick-and-mortar stores",
@@ -222,7 +225,8 @@
         "program": "MSc in Computer Vision",
         "co_supervisors": [
           "Daniel Hernández Ferrándiz"
-        ]
+        ],
+        "author": "Beatriz Pacheco Piñero"
       },
       {
         "title": "Automatic classification of sports videos",
@@ -230,12 +234,14 @@
         "program": "MSc in Computer Vision",
         "co_supervisors": [
           "María del Soto Montalvo Herranz"
-        ]
+        ],
+        "author": "Israel Peñalver Sanchez"
       },
       {
         "title": "Methodology, architecture, and production deployment of models for semantic segmentation of water in images",
         "year": "2023",
-        "program": "MSc in Computer Vision"
+        "program": "MSc in Computer Vision",
+        "author": "Jose Miguel Zamora Batista"
       },
       {
         "title": "Searching for similar plays in sports events",
@@ -243,7 +249,8 @@
         "program": "MSc in Computer Vision",
         "co_supervisors": [
           "Juan Carlos Núñez Moreno"
-        ]
+        ],
+        "author": "Antonio Santo López"
       },
       {
         "title": "Similarity search applied to football sequences",
@@ -251,7 +258,8 @@
         "program": "MSc in Computer Vision",
         "co_supervisors": [
           "Juan Carlos Núñez Moreno"
-        ]
+        ],
+        "author": "Andrés Tena De Tena"
       },
       {
         "title": "A computer vision system for olive selection",
@@ -259,27 +267,32 @@
         "program": "MSc in Computer Vision",
         "co_supervisors": [
           "María del Soto Montalvo Herranz"
-        ]
+        ],
+        "author": "Sergio Izquierdo Núñez"
       },
       {
         "title": "People counting in large open spaces",
         "year": "2020",
-        "program": "MSc in Computer Vision"
+        "program": "MSc in Computer Vision",
+        "author": "Daniel Hernández Ferrándiz"
       },
       {
         "title": "GoalNet: Identifying goal-scoring sequences in football matches",
         "year": "2019",
-        "program": "MSc in Computer Vision"
+        "program": "MSc in Computer Vision",
+        "author": "Borja Souto García"
       },
       {
         "title": "Applying instance segmentation networks to building detection and segmentation in satellite imagery",
         "year": "2018",
-        "program": "MSc in Computer Vision"
+        "program": "MSc in Computer Vision",
+        "author": "Javier Sáez Alonso"
       },
       {
         "title": "Building detection and segmentation in satellite imagery",
         "year": "2018",
-        "program": "MSc in Computer Vision"
+        "program": "MSc in Computer Vision",
+        "author": "Javier Sanchez Egido"
       },
       {
         "title": "Deep learning for detecting the number of lanes and identifying the current lane",
@@ -287,42 +300,50 @@
         "program": "MSc in Computer Vision",
         "co_supervisors": [
           "Juan Carlos Núñez Moreno"
-        ]
+        ],
+        "author": "Sergio Ruiz Hernández"
       },
       {
         "title": "Uav Recognition By Trajectory Analysis Using Temporal Neural Networks",
         "year": "2018",
-        "program": "MSc in Computer Vision"
+        "program": "MSc in Computer Vision",
+        "author": "Julian Lamoso Nuñez"
       },
       {
         "title": "GPU-accelerated plane segmentation in point clouds derived from aerial imagery",
         "year": "2017",
-        "program": "MSc in Computer Vision"
+        "program": "MSc in Computer Vision",
+        "author": "Gustavo Valiente Moreno"
       },
       {
         "title": "Real-time vehicle detection using deep learning",
         "year": "2017",
-        "program": "MSc in Computer Vision"
+        "program": "MSc in Computer Vision",
+        "author": "David Castro Boga"
       },
       {
         "title": "Dual vocational training: Key considerations for small and medium-sized enterprises",
         "year": "2014",
-        "program": "Master’s in Secondary Education"
+        "program": "Master’s in Secondary Education",
+        "author": "Jaume Trilla Torne"
       },
       {
         "title": "Using educational software in vocational education and training: Developing mathematical and learning-to-learn competencies in students with learning difficulties",
         "year": "2014",
-        "program": "Master’s in Secondary Education"
+        "program": "Master’s in Secondary Education",
+        "author": "Miguel Talaya Molina"
       },
       {
         "title": "Analysis and evaluation of the proper and comprehensive use of virtual platforms in an educational institution",
         "year": "2014",
-        "program": "Master’s in Secondary Education"
+        "program": "Master’s in Secondary Education",
+        "author": "Xabier Ucin Perurena"
       },
       {
         "title": "Implementing methodological changes to improve learning in the electricity unit in the second year of compulsory secondary education",
         "year": "2014",
-        "program": "Master’s in Secondary Education"
+        "program": "Master’s in Secondary Education",
+        "author": "José Luis Torre Losada"
       },
       {
         "title": "Articulated tracking with multiple Kinect sensors",
@@ -330,7 +351,8 @@
         "program": "MSc in Computer Vision",
         "co_supervisors": [
           "Antonio Sanz Montemayor"
-        ]
+        ],
+        "author": "Juan Carlos Núñez Moreno"
       },
       {
         "title": "Recognition and correction of physical activities using Kinect",
@@ -338,7 +360,8 @@
         "program": "MSc in Computer Vision",
         "co_supervisors": [
           "Antonio Sanz Montemayor"
-        ]
+        ],
+        "author": "Francisco José Rivero"
       },
       {
         "title": "Computational analysis and GPU acceleration of the PCA algorithm for face recognition problems",
@@ -346,7 +369,8 @@
         "program": "MSc in Computer Vision",
         "co_supervisors": [
           "Antonio Sanz Montemayor"
-        ]
+        ],
+        "author": "Roberto García"
       },
       {
         "title": "GPU-based multi-region evaluation and its application to articulated object tracking",
@@ -354,7 +378,8 @@
         "program": "MSc in Computer Vision",
         "co_supervisors": [
           "Antonio Sanz Montemayor"
-        ]
+        ],
+        "author": "David Concha Gómez"
       },
       {
         "title": "Image segmentation on GPUs: A genetic algorithm approach",
@@ -362,7 +387,8 @@
         "program": "MSc in Computer Vision",
         "co_supervisors": [
           "Norberto Malpica"
-        ]
+        ],
+        "author": "Santiago García"
       },
       {
         "title": "Safe bus: Detection of abandoned objects",
@@ -370,7 +396,8 @@
         "program": "MSc in Computer Vision",
         "co_supervisors": [
           "Juan José Pantrigo"
-        ]
+        ],
+        "author": "Antonio Collazos Carrera"
       },
       {
         "title": "Bus lane departure detection on low-performance platforms",
@@ -378,7 +405,8 @@
         "program": "MSc in Computer Vision",
         "co_supervisors": [
           "Antonio Sanz Montemayor"
-        ]
+        ],
+        "author": "David Fernández López"
       },
       {
         "title": "Human activity recognition based on visual tracking",
@@ -386,7 +414,8 @@
         "program": "MSc in Computer Vision",
         "co_supervisors": [
           "Juan José Pantrigo"
-        ]
+        ],
+        "author": "Javier Hernández Sánchez"
       }
     ]
   }

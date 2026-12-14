@@ -47,11 +47,11 @@ author_profile: true
           <strong class="entry-title">{{ work.title | escape }}</strong> · {{ work.year | escape }}
           {% if work.industrial_doctorate %} · Industrial Doctorate{% endif %}
           {% if work.author %}<br><strong>Author:</strong> {{ work.author | escape }}{% endif %}
-          {% if work.program %}<br>{{ work.program | escape }}{% endif %}
           {% if work.co_supervisors %}
             <br><strong>{% if work.co_supervisors.size == 1 %}Co-supervisor{% else %}Co-supervisors{% endif %}:</strong>
             {{ work.co_supervisors | join: ", " | escape }}
           {% endif %}
+          {% if work.program %}<br>{{ work.program | escape }}{% endif %}
         </li>
       {% endfor %}
     </ul>
