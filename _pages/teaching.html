@@ -27,7 +27,7 @@ author_profile: true
     <ul class="teaching-courses">
       {% for course in category[1] %}
         <li>
-          <strong>{{ course.title | escape }}</strong>
+          <strong class="entry-title">{{ course.title | escape }}</strong>
           {% for program in course.programs %}
             <br>{{ program.name | escape }}
           {% endfor %}
@@ -44,7 +44,7 @@ author_profile: true
     <ul class="teaching-supervision">
       {% for work in category[1] %}
         <li>
-          <strong>{{ work.title | escape }}</strong> · {{ work.year | escape }}
+          <strong class="entry-title">{{ work.title | escape }}</strong> · {{ work.year | escape }}
           {% if work.industrial_doctorate %} · Industrial Doctorate{% endif %}
           {% if work.author %}<br><strong>Author:</strong> {{ work.author | escape }}{% endif %}
           {% if work.program %}<br>{{ work.program | escape }}{% endif %}

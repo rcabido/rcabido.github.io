@@ -9,7 +9,7 @@ author_profile: true
 
 {% for project in site.data.research_projects %}
   <section id="{{ project.id | escape }}">
-    <h2>{{ project.title | escape }}</h2>
+    <h2 class="entry-title">{{ project.title | escape }}</h2>
     <p>
       <strong>Role:</strong> {{ project.role | escape }}<br>
       <strong>Funder:</strong> {{ project.funder | escape }}

@@ -21,7 +21,7 @@ author_profile: true
     <h2 id="{{ section_id }}">{{ section[0] | escape }}</h2>
     {% for entry in section[1] %}
       <article id="{{ entry.id | escape }}">
-        <h3>{{ entry.title | escape }}</h3>
+        <h3 class="entry-title">{{ entry.title | escape }}</h3>
         <p>
           {% if entry.inventors %}
             <strong>Inventors:</strong> {{ entry.inventors | join: ", " | escape }}
